@@ -80,6 +80,6 @@ peerToArrow (Await proof k) =
         --     in a case alternative
         --     at src/Network/TypedProtocol/Composition.hs:72:9-28
 ```
-And still it doesn't mean that the `ProtocolArrow` cannot be developed into feature full solution.  But both quite well convincingly demonstrate that the standard notion of composition is not compatible with a `Peer`.
+And still it doesn't mean that the `ProtocolArrow` cannot be developed into feature full solution.  But both quite convincingly demonstrate that the standard notion of composition is not compatible with a `Peer`.
 
 The code comes from the [coot/idea-protocolarrows](https://github.com/input-output-hk/typed-protocols/tree/coot/idea-protocolarrows) branch.
